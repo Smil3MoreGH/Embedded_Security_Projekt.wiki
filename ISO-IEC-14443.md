@@ -8,11 +8,22 @@ ISO/IEC 14443 ist eine Reihe von Normen, die von der Internationalen Organisatio
 Die Norm umreißt die physikalischen Eigenschaften von Proximity-Karten, einschließlich ihrer Größe, Form und elektrischen Spezifikationen. Sie definiert die Betriebsfrequenz von 13,56 MHz, die für die kontaktlose Kommunikation weit verbreitet ist.
 
 ## Typen von Karten:
-### Typ A
-### Typ B
+Die Karten vom Typ A und B unterscheiden sich zwar in ihren Modulationsverfahren und Kommunikationsprotokollen, aber beide Typen entsprechen der Norm ISO/IEC 14443 und können in verschiedenen Anwendungen wie Zugangskontroll-, Fahrkarten- und Zahlungssystemen eingesetzt werden.
+
+### Typ A (ISO/IEC 14443-1):
+Kommunikationsprotokoll definiert in ISO/IEC 14443-2
+Datenübertragungsraten von 106 kbps oder 212 kbps
+Betriebsabstand von bis zu 10 cm
+Antikollisionsmechanismus: "Antikollision und selektive Abfrage".
+
+### Typ B (ISO/IEC 14443-3):
+Gleiche Datenübertragungsraten wie bei Typ A: 106 kbps oder 212 kbps
+Betriebsabstand von bis zu 10 cm
+Antikollisionsmechanismus: "Slot-Zuweisung".
 
 # Sicherheitsmechanismen:
-ISO
+Einzelheiten zu den in ISO/IEC 14443 spezifizierten Sicherheitsmerkmalen.
+
 ## Authentifizierung:
 ISO/IEC 14443 legt Authentifizierungsprotokolle fest, um die Identität von Proximity-Karten durch den Kartenleser zu überprüfen. Dadurch wird sichergestellt, dass nur autorisierte Karten auf bestimmte Funktionen oder Daten zugreifen können. Die Authentifizierung beinhaltet in der Regel einen Challenge-Response-Mechanismus, bei dem verschlüsselte Nachrichten zwischen der Karte und dem Lesegerät ausgetauscht werden, um ihre Identitäten zu bestätigen.
 
