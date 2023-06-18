@@ -13,8 +13,8 @@
 `#include <Adafruit_PN532.h>`
 
 -   ["Wire.h"](https://github.com/esp8266/Arduino/blob/master/libraries/Wire/Wire.h)
--   ["Wire.h"](https://github.com/PaulStoffregen/SPI/blob/master/SPI.h)
--   ["Wire.h"](https://github.com/adafruit/Adafruit-PN532/blob/master/Adafruit_PN532.h)
+-   ["SPI.h"](https://github.com/PaulStoffregen/SPI/blob/master/SPI.h)
+-   ["Adafruit_PN532.h"](https://github.com/adafruit/Adafruit-PN532/blob/master/Adafruit_PN532.h)
 
 
 ## Hardware
