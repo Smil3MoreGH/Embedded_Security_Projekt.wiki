@@ -1,31 +1,42 @@
-# RFID - Radio-frequency identification
+# Hauptmerkmale von RFID-Systemen
 
-## Kurze Beschreibung:
-RFID ist eine Technologie, die Funkwellen nutzt, um Objekte oder Personen drahtlos zu identifizieren und zu verfolgen. Sie besteht aus RFID-Etiketten (auch Transponder genannt) und RFID-Lesegeräten.
+Elektronische Identifizierung: Eindeutige Identifizierung von Objekten durch elektronisch gespeicherte Daten.
+Kontaktlose Datenübertragung: Drahtloses Auslesen von Daten über Funkfrequenz zur Objektidentifikation.
+Senden auf Abruf: Gekennzeichnete Objekte senden Daten, wenn sie von einem bestimmten Lesegerät aufgerufen werden.
+Überschrift 2: Komponenten eines RFID-Systems
 
-## RFID-Etiketten:
-RFID-Etiketten sind kleine Geräte, die einen Mikrochip und eine Antenne enthalten. Es gibt sie in verschiedenen Formen, z. B. als Karten, Etiketten oder eingebettet in Produkte. Jedes Etikett hat eine eindeutige Kennung (UID), mit der es von anderen Etiketten unterschieden werden kann.
+## Transponder (Tag):
 
-## RFID-Lesegeräte:
-RFID-Lesegeräte sind Geräte, die Funkwellen aussenden und mit RFID-Tags kommunizieren. Sie können Daten auf den Etiketten lesen und schreiben, so dass Informationen zwischen den Etiketten und einem Computersystem ausgetauscht werden können.
+Datenträger: Wird an Objekten angebracht oder in diese integriert und ermöglicht das kontaktlose Lesen und Schreiben per Funk.
+Integrierte Schaltung: Speichert die Identifikationsnummer und andere Daten, die sich auf den Transponder oder das angeschlossene Objekt beziehen.
+Funkfrequenzmodul: Ermöglicht die drahtlose Kommunikation mit dem Lesegerät.
 
-## Frequenzbänder:
-RFID arbeitet in verschiedenen Frequenzbändern, darunter Niederfrequenz (LF), Hochfrequenz (HF) und Ultrahochfrequenz (UHF). Die Wahl der Frequenz hängt von Faktoren wie der Lesereichweite, der Datenübertragungsgeschwindigkeit und den Umgebungsbedingungen ab.
+## Lesegerät:
 
-## Lesereichweite:
-Die Lesereichweite von RFID hängt von der verwendeten Frequenz und der Ausgangsleistung des Lesegeräts ab. Sie kann von einigen Zentimetern bis zu mehreren Metern reichen. Kürzere Lesereichweiten sind typischerweise bei HF- und LF-Systemen zu finden, während UHF-Systeme längere Lesereichweiten bieten.
+Lese- oder Lese-/Schreibeinheit: Entnimmt Daten aus dem Transponder und kann Daten auf ihn schreiben.
+Antenne: Ermöglicht die Kommunikation mit dem Transponder über Funkwellen.
+Datenübertragung: Gewährleistet die Datenqualität und bildet häufig Schnittstellen zu anderen Systemen für die weitere Verarbeitung.
 
-## Datenspeicherung:
-Je nach Speicherkapazität können RFID-Tags unterschiedliche Datenmengen speichern. Einige Tags verfügen über einen Nur-Lese-Speicher (ROM), andere über einen Schreib-Lese-Speicher (RAM oder EEPROM), mit dem sich Daten ändern oder aktualisieren lassen.
+![image](https://github.com/Smil3MoreGH/Embedded_Security_Projekt/assets/73059580/0d2a6999-9c72-4c36-b995-5f55691897b1)
 
-## Passive vs. aktive Etiketten:
-RFID-Tags können entweder passiv oder aktiv sein. Passive Tags beziehen ihre Energie aus den vom Lesegerät ausgesendeten Funkwellen, während aktive Tags über eine eigene Energiequelle (Batterie) verfügen und Signale über größere Entfernungen übertragen können.
+## Verschlüsselung und Authentifizierung:
 
-## Anwendungen:
-Die RFID-Technologie wird in einer Vielzahl von Branchen eingesetzt, darunter Lieferkettenmanagement, Bestandsverfolgung, Anlagenverwaltung, Zugangskontrolle, Zahlungssysteme und Transportwesen. Sie bietet Echtzeittransparenz, verbessert die Effizienz und erhöht die Sicherheit in diesen Bereichen.
+**Verschlüsselung:** RFID-Systeme verwenden kryptografische Algorithmen (z. B. AES, RSA), um die zwischen Tags und Lesegeräten übertragenen Daten zu verschlüsseln. Dadurch wird sichergestellt, dass die Daten geschützt sind und nur von autorisierten Stellen mit den entsprechenden Entschlüsselungsschlüsseln abgerufen werden können.
+**Authentifizierung:** RFID-Systeme setzen Authentifizierungsprotokolle ein, um die Echtheit von Tags und Lesegeräten zu überprüfen. Dabei kann es sich um Challenge-Response-Mechanismen handeln, bei denen das Lesegerät eine Aufforderung an das Tag sendet, das daraufhin mit einer korrekten Antwort auf der Grundlage gemeinsamer geheimer Schlüssel oder kryptografischer Berechnungen antwortet. Auf diese Weise kann verhindert werden, dass nicht autorisierte Tags oder Lesegeräte auf das System zugreifen.
 
-## Integration in IT-Systeme:
-RFID-Systeme erfordern häufig eine Integration in die IT-Infrastruktur. Dazu gehören der Anschluss von RFID-Lesegeräten an ein Netzwerk, die Entwicklung von Softwareschnittstellen zur Erfassung und Verarbeitung von RFID-Daten sowie die Integration in bestehende Datenbanken oder Unternehmenssysteme.
+## Sichere Schlüsselverwaltung:
+**Schlüsselverteilung:** Sichere Schlüsselverteilungsprotokolle werden verwendet, um kryptografische Schlüssel zwischen autorisierten Einheiten (Tags, Lesegeräte, Backend-Systeme) sicher auszutauschen. Dadurch wird sichergestellt, dass die Schlüssel sicher ausgetauscht werden und nicht für potenzielle Angreifer zugänglich sind.
+**Schlüsselgenerierung:** Sichere Schlüsselgenerierungstechniken werden eingesetzt, um starke kryptografische Schlüssel zu erzeugen, die gegen Brute-Force-Angriffe resistent sind. Zur Generierung dieser Schlüssel werden Zufallszahlengeneratoren oder kryptografische Algorithmen verwendet.
+**Schlüsselwiderruf:** Schlüsselwiderrufsmechanismen werden implementiert, um kompromittierte oder verlorene Schlüssel für ungültig zu erklären. Wenn ein Schlüssel kompromittiert ist, kann er widerrufen werden, wodurch er für die künftige Kommunikation unbrauchbar wird und die Sicherheit des Systems gewährleistet ist.
 
-## Sicherheitsaspekte:
-RFID-Systeme erfordern geeignete Sicherheitsmaßnahmen, um Daten zu schützen und unbefugten Zugriff zu verhindern. Verschlüsselung, Authentifizierungsprotokolle und Zugangskontrollmechanismen sollten implementiert werden, um sensible Informationen zu schützen, die zwischen Tags, Lesegeräten und Backend-Systemen übertragen werden.
+## Schutz der Privatsphäre:
+**Pseudonymisierung:** Persönlich identifizierbare Informationen (PII) können pseudonymisiert werden, d. h. identifizierbare Daten werden durch temporäre Identifikatoren ersetzt. Dies trägt zum Schutz der Privatsphäre des Einzelnen bei, da eine direkte Identifizierung verhindert wird.
+**Randomisierung:** Mit Hilfe von Randomisierungstechniken können übertragene Daten mit Rauschen oder Zufallsdaten versehen werden, so dass es für Unbefugte schwieriger wird, die Aktivitäten von Personen zuzuordnen oder zu verfolgen.
+**Tokenisierung:** Bei der Tokenisierung werden sensible Daten durch eindeutige Token ersetzt, die keine sinnvolle Korrelation zu den ursprünglichen Informationen aufweisen. Auf diese Weise können sensible Daten wie Kreditkartennummern oder persönliche Kennungen vor unbefugtem Zugriff oder Diebstahl geschützt werden.
+
+## Sichere Kommunikationskanäle:
+**SSL/TLS:** Secure Sockets Layer (SSL) und sein Nachfolger Transport Layer Security (TLS) sind weit verbreitete Protokolle zum Aufbau sicherer Kommunikationskanäle über Netzwerke. Sie bieten Verschlüsselung, Authentifizierung und Datenintegrität, um die zwischen Tags, Lesegeräten und Backend-Systemen übertragenen Daten vor Abhören oder Manipulationen zu schützen.
+
+## Prüfung und Protokollierung:
+**Überprüfungen:** RFID-Systeme implementieren Audit-Mechanismen zur Verfolgung und Überwachung von Systemaktivitäten, einschließlich Zugriffsversuchen, Datenübertragungen und Konfigurationsänderungen. Auf diese Weise wird ein Prüfprotokoll für die Sicherheitsanalyse erstellt, das dazu beitragen kann, nicht autorisierte oder verdächtige Aktivitäten zu erkennen.
+**Protokollierung:** In den Systemprotokollen werden relevante Ereignisse und Aktivitäten im RFID-System aufgezeichnet. Dazu gehört die Erfassung von Details wie Datum, Uhrzeit, Ereignistyp und beteiligte Stellen. Die Protokolle können für forensische Analysen, die Reaktion auf Vorfälle und die Einhaltung von Vorschriften verwendet werden, um potenzielle Sicherheitsverletzungen oder Anomalien zu erkennen.
