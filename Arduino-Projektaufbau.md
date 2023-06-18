@@ -1,6 +1,6 @@
 # Arduino Projektaufbau
 
-![RFID drawio (1)](https://github.com/Smil3MoreGH/Embedded_Security_Projekt/assets/73059580/4d6c241a-8e7b-4d81-bc3f-d3ce6b881d5c)
+![RFID drawio (2)](https://github.com/Smil3MoreGH/Embedded_Security_Projekt/assets/73059580/60fbdfef-c0da-44b8-bfaa-d2826f99d584)
 
 ## Arduino IDE
 
@@ -9,14 +9,13 @@
 ### Arduino Libraries
 
 `#include <Wire.h>`
-`#include <PN532_I2C.h>`
-`#include <PN532.h>`
-`#include <NfcAdapter.h>`
+`#include <SPI.h>`
+`#include <Adafruit_PN532.h>`
 
 -   ["Wire.h"](https://github.com/esp8266/Arduino/blob/master/libraries/Wire/Wire.h)
--   ["PN532_I2C.h"](https://github.com/nurun/arduino_NFC/blob/master/PN532_I2C.h)
--   ["PN532.h"](https://github.com/nurun/arduino_NFC/blob/master/PN532_I2C.h)
--   ["NfcAdapter.h"](https://github.com/don/NDEF/blob/master/NfcAdapter.h)
+-   ["Wire.h"](https://github.com/PaulStoffregen/SPI/blob/master/SPI.h)
+-   ["Wire.h"](https://github.com/adafruit/Adafruit-PN532/blob/master/Adafruit_PN532.h)
+
 
 ## Hardware
 
