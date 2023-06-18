@@ -1,5 +1,7 @@
 # Arduino Projektaufbau
 
+![RFID drawio (1)](https://github.com/Smil3MoreGH/Embedded_Security_Projekt/assets/73059580/4d6c241a-8e7b-4d81-bc3f-d3ce6b881d5c)
+
 ## Arduino IDE
 
 -   [Arduino IDE 1.8.19](https://www.arduino.cc/en/software)
