@@ -10,13 +10,13 @@ Die Norm umreißt die physikalischen Eigenschaften von Proximity-Karten, einschl
 ## Typen von Karten:
 Die Karten vom Typ A und B unterscheiden sich zwar in ihren Modulationsverfahren und Kommunikationsprotokollen, aber beide Typen entsprechen der Norm ISO/IEC 14443 und können in verschiedenen Anwendungen wie Zugangskontroll-, Fahrkarten- und Zahlungssystemen eingesetzt werden.
 
-### Typ A (ISO/IEC 14443-1):
+### Typ A:
 Kommunikationsprotokoll definiert in ISO/IEC 14443-2
 Datenübertragungsraten von 106 kbps oder 212 kbps
 Betriebsabstand von bis zu 10 cm
 Antikollisionsmechanismus: "Antikollision und selektive Abfrage".
 
-### Typ B (ISO/IEC 14443-3):
+### Typ B:
 Gleiche Datenübertragungsraten wie bei Typ A: 106 kbps oder 212 kbps
 Betriebsabstand von bis zu 10 cm
 Antikollisionsmechanismus: "Slot-Zuweisung".
