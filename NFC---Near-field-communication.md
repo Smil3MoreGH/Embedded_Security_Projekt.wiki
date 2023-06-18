@@ -24,7 +24,7 @@ In diesem Modus können zwei Smartphones oder ein Smartphone und ein Tablet eine
 * Jeder NFC-Chip hat eine weltweit eindeutige Identifikationsnummer. So wird jedes Produkt einzigartig, nachvollziehbar und ein Original.
 * Die Daten auf dem Chip können jederzeit ergänzt, ausgelesen und geändert werden
 
-![image](https://github.com/Smil3MoreGH/Embedded_Security_Projekt/assets/73059580/84a1f89b-a939-40c7-b660-2dd46ffc8699)
+![image](https://github.com/Smil3MoreGH/Embedded_Security_Projekt/assets/73059580/88515da7-dc68-423b-94fe-05f15927700f)
 
 # Verschieden Arten von Tags
 ## Tag 1 Typ:
