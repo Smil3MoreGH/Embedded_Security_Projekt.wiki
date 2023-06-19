@@ -5,3 +5,7 @@
 * https://www.bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Standards-und-Zertifizierung/RFID/rfid_node.html 
 * https://nfc-forum.org/learn/nfc-technology/ 
 * https://kreditkarte.net/lexikon/emv-chip/ 
+* http://wiki.sunfounder.cc/index.php?title=PN532_NFC_RFID_Module 
+* https://rfid-finder.com/rfid-auto-id-technologie/rfid-transponder/ 
+* https://www.trendmicro.com/vinfo/us/security/news/security-technology/faq-emv-credit-cards 
+* https://www.security.org/digital-safety/credit-card-fraud-report/ 
