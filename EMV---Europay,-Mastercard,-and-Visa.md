@@ -7,6 +7,13 @@ NFC hingegen ist eine drahtlose Kommunikationstechnologie, die kontaktlose Inter
 Obwohl EMV-Chipkarten NFC unterstützen können, besitzen nicht alle EMV-Karten NFC-Funktionen. EMV und NFC sind miteinander verbundene, aber unterschiedliche Technologien, die zusammenarbeiten, um sichere und bequeme Zahlungen zu ermöglichen.
 
 # Transaktionsablauf EMV
+Die EMV-Norm wird ständig weiterentwickelt und umfasst neue Sicherheitsmechanismen wie die dynamische Datenauthentifizierung (DDA).
+
+Sie basiert auf der Public-Key-Kryptografie, in der Regel der RSA-Kryptografie. Jede EMV-Chipkarte enthält ein eindeutiges öffentliches und privates Schlüsselpaar, das bei der Authentifizierung verwendet wird.
+
+Nach Aufforderung durch das Terminal verwendet die Karte einen Schlüssel, um einen gültigen kryptografischen Code zu erzeugen, der an das Terminal zurückgesendet wird.
+
+Dieser Code ist einzigartig für diese Transaktion und beweist, dass die Karte echt ist. Das Terminal verwendet den zweiten Schlüssel, um den von der Karte zurückgesendeten Code zu validieren.
 
 ![image](https://github.com/Smil3MoreGH/Embedded_Security_Projekt/assets/73059580/eaff8815-3683-4106-8c6b-b5da6028f33a)
 
